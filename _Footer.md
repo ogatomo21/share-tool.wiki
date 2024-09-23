@@ -1,2 +1,2 @@
 ![アイコン](https://webfullsympathy.github.io/profile.jpg)
-制作者：[ウェブ完理](https://webfullsympathy.github.io)
+<p style="font-size: 180%">制作者：<a href="https://webfullsympathy.github.io">ウェブ完理</a></p>
